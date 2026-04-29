@@ -1,0 +1,11 @@
+{
+  "device_name": "My Smart ESP8266",
+  "wifi_ssid": "",
+  "wifi_pass": "",
+  "relays": [
+    { "id": 1, "name": "Relay 1", "state": false, "pin": 5 },
+    { "id": 2, "name": "Relay 2", "state": false, "pin": 4 },
+    { "id": 3, "name": "Relay 3", "state": false, "pin": 14 },
+    { "id": 4, "name": "Relay 4", "state": false, "pin": 12 }
+  ]
+}
